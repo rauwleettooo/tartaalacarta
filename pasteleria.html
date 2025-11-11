@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pastelería - Panadería Picola</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ------------------ ESTILOS GENERALES ------------------ */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Lato", sans-serif;
+      color: #6b3f24;
+      background-image: url("img/surtido-de-pan-horneado-y-copia-espacio-negro-de-fondo.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      min-height: 100vh;
+    }
+
+    /* ------------------ CABECERA ------------------ */
+    .cabecera {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      background-color: rgba(46, 46, 46, 0.85);
+      backdrop-filter: blur(4px);
+      padding: 10px 40px;
+      height: 120px;
+      color: #eed9c4;
+    }
+
+    .titulo {
+      font-family: "Dancing Script", cursive;
+      font-weight: 700;
+      font-size: 40px;
+      color: #e6e6e6;
+      letter-spacing: 1px;
+    }
+
+    .cabecera-logo img {
+      width: 150px;
+      height: auto;
+      filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.7));
+    }
+
+    .menu {
+      display: flex;
+      gap: 25px;
+    }
+
+    .opcion_menu a {
+      font-weight: 600;
+      color: #e6e6e6;
+      text-decoration: none;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .opcion_menu a:hover {
+      transform: translateY(-3px);
+      color: #a89f91;
+    }
+
+    /* ------------------ SECCIÓN PASTELERÍA ------------------ */
+    h2 {
+      text-align: center;
+      font-family: "Dancing Script", cursive;
+      font-size: 42px;
+      color: #f1ede8;
+      margin-top: 60px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      padding: 40px;
+      justify-items: center;
+    }
+
+    .producto {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      width: 250px;
+      height: 250px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.4s ease;
+      display: block;
+    }
+
+    .producto:hover img {
+      transform: scale(1.05);
+    }
+
+    .producto h3 {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      right: 0;
+      color: #fff;
+      font-family: "Dancing Script", cursive;
+      font-size: 22px;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 5px 0;
+      margin: 0;
+      border-bottom-left-radius: 12px;
+      border-bottom-right-radius: 12px;
+    }
+
+    /* ------------------ OVERLAY (HOVER) ------------------ */
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .producto:hover .overlay {
+      opacity: 1;
+    }
+
+    .overlay p {
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: 90%;
+    }
+
+    /* ------------------ FOOTER ------------------ */
+    .footer {
+      width: 100%;
+      background-color: rgba(255,255,255,0.9);
+      padding: 15px 10px;
+      color: #666;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    /* ------------------ RESPONSIVE ------------------ */
+    @media (max-width: 1000px) {
+      .galeria {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .galeria {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- CABECERA -->
+  <div class="cabecera">
+    <div class="titulo">PANADERÍA PICOLA</div>
+    <div class="cabecera-logo"><img src="img/logo.png" alt="logo"></div>
+    <div class="menu">
+      <div class="opcion_menu"><a href="index.html">INICIO</a></div>
+      <div class="opcion_menu"><a href="sobrenosotros.html">SOBRE NOSOTROS</a></div>
+      <div class="opcion_menu"><a href="contacto.html">CONTACTO</a></div>
+    </div>
+  </div>
+
+  <!-- SECCIÓN PASTELERÍA -->
+  <h2>Pastelería</h2>
+
+  <section class="galeria">
+    <div class="producto">
+      <img src="img/tarta-fresa.jpg" alt="Tarta de fresas" />
+      <h3>Tarta de Fresas</h3>
+      <div class="overlay">
+        <p>Bizcocho esponjoso con crema pastelera y fresas frescas.<br><strong>Ingredientes:</strong> Harina, huevos, leche, azúcar, mantequilla y fresas naturales.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/croissant.jpg" alt="Croissant de mantequilla" />
+      <h3>Croissant de Mantequilla</h3>
+      <div class="overlay">
+        <p>Hojaldre clásico francés con mantequilla pura.<br><strong>Ingredientes:</strong> Harina de trigo, mantequilla, levadura, leche y sal marina.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/pastel-chocolate.jpg" alt="Pastel de chocolate" />
+      <h3>Pastel de Chocolate</h3>
+      <div class="overlay">
+        <p>Bizcocho húmedo con ganache de cacao belga.<br><strong>Ingredientes:</strong> Cacao puro, harina, huevos, azúcar, nata y mantequilla.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/tarta-queso.jpg" alt="Tarta de queso" />
+      <h3>Tarta de Queso</h3>
+      <div class="overlay">
+        <p>Tarta cremosa al horno con base de galleta.<br><strong>Ingredientes:</strong> Queso crema, huevos, galletas, mantequilla y azúcar.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/macarons.jpg" alt="Macarons" />
+      <h3>Macarons</h3>
+      <div class="overlay">
+        <p>Delicados bocados franceses de almendra.<br><strong>Ingredientes:</strong> Almendra molida, clara de huevo, azúcar glas y crema de mantequilla.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/napolitanas.jpg" alt="Napolitanas de chocolate" />
+      <h3>Napolitanas</h3>
+      <div class="overlay">
+        <p>Hojaldre relleno de crema de cacao.<br><strong>Ingredientes:</strong> Harina, mantequilla, levadura, cacao y huevo.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/cupcakes.jpg" alt="Cupcakes de vainilla" />
+      <h3>Cupcakes de Vainilla</h3>
+      <div class="overlay">
+        <p>Mini bizcochos con buttercream suave.<br><strong>Ingredientes:</strong> Harina, azúcar, huevos, mantequilla y vainilla.</p>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="img/roll-canela.jpg" alt="Rollos de canela" />
+      <h3>Rollos de Canela</h3>
+      <div class="overlay">
+        <p>Rollitos suaves cubiertos con glaseado.<br><strong>Ingredientes:</strong> Harina, mantequilla, canela, azúcar moreno y levadura.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2024 Panadería Picola. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
